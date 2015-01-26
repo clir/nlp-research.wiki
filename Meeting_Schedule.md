@@ -1,3 +1,13 @@
+* Feb 2nd - Safoora: word embedding
+* Feb 9th - Denis: relation extraction
+* Feb 16th - Tomasz and Henry: question answering
+* Feb 23rd - Discussion
+* March 2nd - No meeting
+* March 9th - Spring break
+* March 16th - Johnny and Mike - Sentiment Analysis
+* March 23rd - Meera and Alex - Coreference
+* March 30th - Safoora - Optimization (?)
+
 ## Meeting Schedule (Fall, 2014)
 
 * Induced sub-tree generation (11/03/2014)
