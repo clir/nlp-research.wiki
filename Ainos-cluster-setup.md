@@ -43,6 +43,12 @@
 
 3. Modify the parameters in clearnlp-xx.slurm
 
+        #SBATCH --job-name=JOB_NAME
+        #SBATCH --time=02:00:00
+        #SBATCH --ntasks=1
+        #SBATCH --cpus-per-task=1
+        #SBATCH --mem-per-cpu=2000
+
         # Jar files to run
         export JAR=/home/$USERNAME/jar
         export CLEARNLP_COREF=$JAR/clearnlp-xx.jar
@@ -52,6 +58,8 @@
 
         # Run line
         java edu.emory.clir.clearnlp.CLASS_PATH
+
+    > Please change JOB_NAME to your task name, and unit for mem-per-cpu: MB
 
 4. Submit task to ainos
 
