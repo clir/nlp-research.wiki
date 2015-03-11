@@ -56,7 +56,7 @@
 4. Submit task to ainos
 
         sbatch clearnlp-xx.slurm
-> System output file with be created under same directory where clearnlp-xx.slurm is
+> Output file will be created within the directory of clearnlp-xx.slurm
 
 ###View/Kill running task(s) (if needed)
 
