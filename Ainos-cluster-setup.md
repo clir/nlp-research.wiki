@@ -1,13 +1,13 @@
 # Ainos Cluster Setup Guide
 
 ## Set up ClearNLP on your ainos profile
-> *** You will no longer need your own ClearNLP jar files once the shared library is set up.
 
     1. ssh ACCOUNT at ainos.mathcs.emory.edu
     2. cp ~henryyhc/share/* .
     3. cd scripts
     4. vim template.slurm
     5. Change the value of USERNAME to your account name
+> You will no longer need your own ClearNLP jar files once the shared library is set up.
 
 ***
 ## How to submit task to ainos
