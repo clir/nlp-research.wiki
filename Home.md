@@ -1,3 +1,3 @@
 ## NLP @ Emory
 
-* [Click here](README.md).
+* [Click here](nlp-research/README.md).
