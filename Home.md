@@ -1,3 +1,3 @@
 ## NLP @ Emory
 
-* [Meeting Schedule](Meeting_Schedule).
+* [Click here](README.md).
